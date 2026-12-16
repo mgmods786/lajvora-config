@@ -1,14 +1,16 @@
 # Lajvora — Afghan Live TV
 
-**Latest version: v1.0.0** (versionCode 6)
+**Latest version: v1.0.0** (versionCode 20)
 
 Download Lajvora:
 https://drive.google.com/file/d/1ZbUARKhNTG6wjJ_dQhIlf1Yb3TtyCuft/view?usp=drivesdk
 
-944 live channels in one app — Afghanistan TV, Cricket, Sports, Football, Boxing, News, Movies, Music, Kids, Documentary, Entertainment, Education, Religious and World TV, with country flags and names.
+Website: https://mgmods786.github.io/lajvora-website/
+
+946 live channels in one app — Afghanistan TV, Cricket, Sports, Football, Boxing, News, Movies, Music, Kids, Documentary, Entertainment, Education, Religious and World TV, with country flags and names.
 
 - Crystal emerald-green design with gold crown logo
-- Google login only (members only), Google profile picture and name
+- No login gate, opens Home directly; optional Google sign-in in Settings
 - Pashto / Dari / English
 - Search, categories, country filter and favorites
 - Player Fit / Zoom, tap to show/hide controls, true fullscreen
