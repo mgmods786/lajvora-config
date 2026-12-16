@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "banner": {
+  "enabled": false,
+  "text": "",
+  "imageUrl": "",
+  "linkUrl": ""
+ },
+ "announcement": {
+  "enabled": false,
+  "text": ""
+ },
+ "texts": {
+  "tagline": "AFGHAN LIVE TV",
+  "searchHint": ""
+ },
+ "categories": [
+  "All",
+  "Afghanistan",
+  "Cricket",
+  "Sports",
+  "Football",
+  "Boxing",
+  "News",
+  "Movies",
+  "Music",
+  "Kids",
+  "Documentary",
+  "Entertainment",
+  "Education",
+  "Religious"
+ ],
+ "features": {
+  "scores": true,
+  "cricket": true,
+  "football": true,
+  "search": true,
+  "sportToggle": true,
+  "ads": true
+ },
+ "scores": {
+  "source": "espn",
+  "refreshSeconds": 60
+ }
+}
