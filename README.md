@@ -1,6 +1,6 @@
 # Lajvora — Afghan Live TV
 
-**Latest version: v1.0.4** (versionCode 5)
+**Latest version: v1.0.0** (versionCode 5)
 
 Download Lajvora:
 https://drive.google.com/file/d/1ZbUARKhNTG6wjJ_dQhIlf1Yb3TtyCuft/view?usp=drivesdk
@@ -18,3 +18,5 @@ https://drive.google.com/file/d/1ZbUARKhNTG6wjJ_dQhIlf1Yb3TtyCuft/view?usp=drive
 - Ads are OFF; a Monetag banner slot is ready in Admin for later (`ads.json`)
 
 This repo is the public config only: `channels.json`, `update.json`, `ads.json` and `SUPABASE_SETUP.sql`. App code is in private repositories.
+
+- Live Cricket + Live Football scores (real data, Worker cache, see worker/README.md)
