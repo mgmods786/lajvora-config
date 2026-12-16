@@ -1,5 +1,6 @@
 -- Run once in Supabase SQL Editor (watanflix project)
-create table if not exists public.lajvora_users(email text primary key, name text, last_seen timestamptz default now());
+create table if not exists public.lajvora_users(email text primary key, name text, last_seen timestamptz default now(), watching_channel text);
+alter table public.lajvora_users add column if not exists watching_channel text;
 create table if not exists public.lajvora_favorites(email text, channel_url text, primary key(email,channel_url));
 create table if not exists public.lajvora_config(id text primary key, config jsonb, updated_at timestamptz default now());
 alter table public.lajvora_users enable row level security;
