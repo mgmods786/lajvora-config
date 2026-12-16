@@ -18,3 +18,11 @@ https://drive.google.com/file/d/1ZbUARKhNTG6wjJ_dQhIlf1Yb3TtyCuft/view?usp=drive
 - Ads are OFF; a Monetag banner slot is ready in Admin for later (`ads.json`)
 
 This repo is the public config only: `channels.json`, `update.json`, `ads.json` and `SUPABASE_SETUP.sql`. App code is in private repositories.
+
+## Online changes (no APK update)
+Edit online, app reads on open + every 5 min, cache fallback:
+- channels.json — channels/categories/countries (youtube/web filtered in app)
+- appconfig.json — banner, announcement, texts (tagline/searchHint), categories order, feature flags (scores/cricket/football/search/sportToggle/ads), scores source (espn|sportsdb) + refreshSeconds
+- ads.json — Monetag on/off + zone
+- score.json — optional worker/API override
+- update.json — ONLY for true code-fix APK releases
