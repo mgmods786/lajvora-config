@@ -41,5 +41,88 @@
  "scores": {
   "source": "espn",
   "refreshSeconds": 60
+ },
+ "matchStreams": {
+  "cricket": {
+   "channels": [
+    "RTA Sport",
+    "Willow Sports HD",
+    "Willow Sports",
+    "Cricket Gold",
+    "DD Sports HD",
+    "DD Sports",
+    "M Sports",
+    "Willow Sports EMEA"
+   ],
+   "keywords": [
+    "cricket",
+    "willow",
+    "rta sport",
+    "dd sports",
+    "m sports"
+   ]
+  },
+  "football": {
+   "channels": [
+    "beIN Sports English 1",
+    "beIN SPORTS XTRA",
+    "Premier Sports",
+    "A Spor SD",
+    "FIFA+",
+    "CBS Sports Golazo Network",
+    "Alkass One",
+    "Varzesh TV",
+    "IRIB 3",
+    "HTSpor TV",
+    "Tivibu Spor",
+    "Futbol",
+    "Real Madrid TV English HD",
+    "MUTV"
+   ],
+   "keywords": [
+    "bein",
+    "premier sports",
+    "a spor",
+    "fifa",
+    "golazo",
+    "alkass",
+    "varzesh",
+    "irib",
+    "htspor",
+    "tivibu",
+    "futbol",
+    "real madrid",
+    "mutv"
+   ]
+  },
+  "rules": [
+   {
+    "keywords": [
+     "afghanistan"
+    ],
+    "channels": [
+     "RTA Sport"
+    ]
+   },
+   {
+    "keywords": [
+     "australia",
+     "new zealand",
+     "india",
+     "england",
+     "pakistan",
+     "sri lanka",
+     "bangladesh",
+     "south africa",
+     "west indies",
+     "zimbabwe"
+    ],
+    "channels": [
+     "Willow Sports HD",
+     "Willow Sports",
+     "RTA Sport"
+    ]
+   }
+  ]
  }
 }
