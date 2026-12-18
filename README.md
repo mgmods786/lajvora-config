@@ -1,6 +1,6 @@
 # Lajvora — Afghan Live TV
 
-**Latest version: v1.0.0** (versionCode 20)
+**Latest version: v1.0.0** (versionCode 21)
 
 Download Lajvora:
 https://drive.google.com/file/d/1ZbUARKhNTG6wjJ_dQhIlf1Yb3TtyCuft/view?usp=drivesdk
